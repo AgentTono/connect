@@ -22,13 +22,13 @@
         "key": "rationale",
         "name": { "value": "Rationale" },
         "description": { "value": "The rationale behind this item." },
-        "type": "rich-text"
+        "type": "rich_text"
       },
       {
         "key": "notes",
         "name": { "value": "Additional notes" },
         "description": { "value": "Additional notes or comments." },
-        "type": "richText"
+        "type": "rich_text"
       }
     ]
   }
